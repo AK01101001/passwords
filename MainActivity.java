@@ -48,6 +48,25 @@ public class MainActivity extends AppCompatActivity {
                     break;
             }
         }
+        calculateStengh();
         binding.out.setText(password.toString());
+    }
+
+    private void calculateStengh() {
+        String str ="";
+        int lenght = Integer.parseInt(binding.count.getText().toString());
+        if (lenght>=12&&binding.duze.isChecked()&&binding.cyfry.isChecked()&&binding.znaki.isChecked())
+        {
+            str ="Silne";
+        }
+        else if (lenght>=12&&(binding.duze.isChecked()||binding.cyfry.isChecked()||binding.znaki.isChecked()))
+        {
+            str ="Niezłe";
+        }
+        else
+        {
+            str ="Słabe";
+        }
+        binding.strenght.setText(str);
     }
 }
