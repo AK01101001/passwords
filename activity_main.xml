@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="number"
+        android:hint="count" />
+
+    <CheckBox
+        android:id="@+id/male"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:enabled="false"
+        android:text="male" />
+
+    <CheckBox
+        android:id="@+id/duze"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="duze" />
+
+    <CheckBox
+        android:id="@+id/cyfry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="cyfry" />
+
+    <CheckBox
+        android:id="@+id/znaki"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="znaki" />
+
+    <Button
+        android:id="@+id/make"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="make" />
+
+    <TextView
+        android:id="@+id/out"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="password" />
+
+</LinearLayout>
